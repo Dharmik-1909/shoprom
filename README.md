@@ -16,6 +16,9 @@ A responsive wholesale e-commerce website with a customer storefront, a protecte
 
 ![Login page](docs/screenshots/login.png)
 
+![MongoDB Atlas](docs/screenshots/MongoDBAtlas.png)
+
+
 > Screenshots show a freshly seeded store, so products use placeholder images. Add real photos from the admin dashboard (see below).
 
 ## Demo login credentials
