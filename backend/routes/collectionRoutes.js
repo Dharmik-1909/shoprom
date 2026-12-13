@@ -1,0 +1,10 @@
+const router = require('express').Router();
+const c = require('../controllers/collectionController');
+const { protect } = require('../middleware/authMiddleware');
+const admin = require('../middleware/adminMiddleware');
+router.get('/', c.list);
+router.get('/:slug', c.getBySlug);
+router.post('/', protect, admin, c.create);
+router.put('/:id', protect, admin, c.update);
+router.delete('/:id', protect, admin, c.remove);
+module.exports = router;
