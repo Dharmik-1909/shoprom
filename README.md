@@ -150,3 +150,7 @@ Import `postman_collection.json` into Postman and set `baseUrl` to `http://local
 - Backend: set `NODE_ENV=production`, `CLIENT_URL` to the deployed frontend, and `COOKIE_SAMESITE=none` if the frontend and API are on different domains (requires HTTPS).
 - Frontend: set `VITE_API_URL=https://<api-host>/api`, then `npm run build`.
 - In Atlas, remove any `0.0.0.0/0` entry and allow only your server's IP.
+
+## video explaination
+
+[text](https://drive.google.com/file/d/14vVK0dL2JDK2s8DQ49bI-i3HVD3_dxvt/view?usp=sharing)
